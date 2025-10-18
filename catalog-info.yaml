@@ -1,0 +1,30 @@
+apiVersion: backstage.io/v1alpha1
+kind: ProofOfConcept
+metadata:
+  name: test-api-deployment-1760777658
+  title: Test Api Deployment 1760777658
+  description: Proof of concept for test-api-deployment-1760777658
+  annotations:
+    github.com/project-slug: sf34gsd/test-api-deployment-1760777658
+    poc.liven.ai/docker-image: gcr.io/deeplearning2-178817/test-api-deployment-1760777658:latest
+  tags:
+    - poc
+    - experimental
+  links:
+    - url: https://github.com/sf34gsd/test-api-deployment-1760777658
+      title: GitHub Repository
+      icon: github
+spec:
+  type: api
+  lifecycle: production
+  owner: ai-labs
+  repository: https://github.com/sf34gsd/test-api-deployment-1760777658
+  dockerImage: gcr.io/deeplearning2-178817/test-api-deployment-1760777658:latest
+  deploymentStatus: stopped
+  infrastructure:
+    provider: cloudrun
+    region: us-central1
+    serviceName: test-api-deployment-1760777658
+    resources:
+      cpu: 1
+      memory: 512Mi
